@@ -1,0 +1,4 @@
+interface:
+  display_name: "MOE Skill Creator"
+  short_description: "把方法论与知识资料构建成项目级多专家 Skill 仓库"
+  default_prompt: "Use $moe-skill-creator to turn my domain materials into a project-level router and specialist skill repository."

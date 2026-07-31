@@ -1,0 +1,23 @@
+{
+  "skill_name": "moe-skill-creator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我有一套职业咨询方法，包括定位访谈、优势证据分析、岗位匹配和行动复盘。请把我提供的课程稿与案例做成一个项目级 Skill 仓库，让用户只记一个入口。",
+      "expected_output": "Designs a thin main router, distinct specialist skills, shared source-grounded knowledge assets, a manifest, and a validated repository without inventing domain content.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "参考一个多 Skill 工具箱的结构，把我们内部招聘 SOP、候选人案例和术语表做成可安装的多专家 Skill 项目。资料中有公司私有内容，也引用了一个 CC BY-NC 仓库。",
+      "expected_output": "Audits source rights, separates private and restricted materials, creates original project structure, and validates routing and provenance.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "给我做一个把 CSV 固定三列改名并导出的 Skill，输入输出都不变。",
+      "expected_output": "Recommends a normal single skill instead of manufacturing a project-level MOE architecture.",
+      "files": []
+    }
+  ]
+}
